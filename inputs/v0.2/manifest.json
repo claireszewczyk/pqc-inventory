@@ -1,0 +1,200 @@
+[
+  {
+    "case": "correction",
+    "run": "correction__1__A_B1_B2",
+    "input": "correction.csv",
+    "sequence": [
+      "A",
+      "B1",
+      "B2"
+    ]
+  },
+  {
+    "case": "correction",
+    "run": "correction__2__A_B1_B2_B1",
+    "input": "correction.csv",
+    "sequence": [
+      "A",
+      "B1",
+      "B2",
+      "B1"
+    ]
+  },
+  {
+    "case": "correction",
+    "run": "correction__3__B2_A_B1",
+    "input": "correction.csv",
+    "sequence": [
+      "B2",
+      "A",
+      "B1"
+    ]
+  },
+  {
+    "case": "correction",
+    "run": "correction__4__B2_B1_A_B1",
+    "input": "correction.csv",
+    "sequence": [
+      "B2",
+      "B1",
+      "A",
+      "B1"
+    ]
+  },
+  {
+    "case": "no_revision_evidence",
+    "run": "no_revision_evidence__1__A_B1",
+    "input": "no_revision_evidence.csv",
+    "sequence": [
+      "A",
+      "B1"
+    ]
+  },
+  {
+    "case": "no_revision_evidence",
+    "run": "no_revision_evidence__2__B1_A",
+    "input": "no_revision_evidence.csv",
+    "sequence": [
+      "B1",
+      "A"
+    ]
+  },
+  {
+    "case": "newer_without_replacement",
+    "run": "newer_without_replacement__1__B1_B2_A",
+    "input": "newer_without_replacement.csv",
+    "sequence": [
+      "B1",
+      "B2",
+      "A"
+    ]
+  },
+  {
+    "case": "equal_timestamp_replacement",
+    "run": "equal_timestamp_replacement__1__A_B1_B2",
+    "input": "equal_timestamp_replacement.csv",
+    "sequence": [
+      "A",
+      "B1",
+      "B2"
+    ]
+  },
+  {
+    "case": "equal_timestamp_replacement",
+    "run": "equal_timestamp_replacement__2__B2_B1_A",
+    "input": "equal_timestamp_replacement.csv",
+    "sequence": [
+      "B2",
+      "B1",
+      "A"
+    ]
+  },
+  {
+    "case": "equal_timestamp_independent",
+    "run": "equal_timestamp_independent__1__A_B1",
+    "input": "equal_timestamp_independent.csv",
+    "sequence": [
+      "A",
+      "B1"
+    ]
+  },
+  {
+    "case": "equal_timestamp_independent",
+    "run": "equal_timestamp_independent__2__B1_A",
+    "input": "equal_timestamp_independent.csv",
+    "sequence": [
+      "B1",
+      "A"
+    ]
+  },
+  {
+    "case": "branching_equal_timestamp",
+    "run": "branching_equal_timestamp__1__A_B1_B2_Alt1",
+    "input": "branching_equal_timestamp.csv",
+    "sequence": [
+      "A",
+      "B1",
+      "B2",
+      "Alt1"
+    ]
+  },
+  {
+    "case": "branching_equal_timestamp",
+    "run": "branching_equal_timestamp__2__Alt1_B2_B1_A",
+    "input": "branching_equal_timestamp.csv",
+    "sequence": [
+      "Alt1",
+      "B2",
+      "B1",
+      "A"
+    ]
+  },
+  {
+    "case": "revision_chain",
+    "run": "revision_chain__1__B3_B1_B2_B1",
+    "input": "revision_chain.csv",
+    "sequence": [
+      "B3",
+      "B1",
+      "B2",
+      "B1"
+    ]
+  },
+  {
+    "case": "missing_predecessor",
+    "run": "missing_predecessor__1__B2_A",
+    "input": "missing_predecessor.csv",
+    "sequence": [
+      "B2",
+      "A"
+    ]
+  },
+  {
+    "case": "different_components",
+    "run": "different_components__1__A_B1",
+    "input": "different_components.csv",
+    "sequence": [
+      "A",
+      "B1"
+    ]
+  },
+  {
+    "case": "cross_component",
+    "run": "cross_component__1__A_B1_B2",
+    "input": "cross_component.csv",
+    "sequence": [
+      "A",
+      "B1",
+      "B2"
+    ]
+  },
+  {
+    "case": "cross_source",
+    "run": "cross_source__1__A_B2",
+    "input": "cross_source.csv",
+    "sequence": [
+      "A",
+      "B2"
+    ]
+  },
+  {
+    "case": "duplicate_revision",
+    "run": "duplicate_revision__1__A_B1_Alt1",
+    "input": "duplicate_revision.csv",
+    "sequence": [
+      "A",
+      "B1",
+      "Alt1"
+    ]
+  },
+  {
+    "case": "duplicate_revision",
+    "run": "duplicate_revision__2__Alt1_B1_A",
+    "input": "duplicate_revision.csv",
+    "sequence": [
+      "Alt1",
+      "B1",
+      "A"
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "case": "shared",
+  "components": [
+    {
+      "conflict_status": "not_reviewed",
+      "contributing_export_ids": [
+        "A",
+        "B"
+      ],
+      "discarded_history": "unavailable",
+      "join_key": "component_id",
+      "join_value": "C1",
+      "links": [
+        {
+          "service_id": "S1",
+          "source_component_id": "C1"
+        },
+        {
+          "service_id": "S2",
+          "source_component_id": "C1"
+        }
+      ],
+      "output_component": "C1",
+      "retained_owner_claim": "Lee",
+      "reviews": [],
+      "source_component_ids": [
+        "C1"
+      ]
+    }
+  ],
+  "input_file": "inputs/shared.csv",
+  "method": "primary_baseline",
+  "sequence": "A+B+A"
+}

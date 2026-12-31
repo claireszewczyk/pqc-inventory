@@ -1,0 +1,188 @@
+{
+  "case": "revision_chain",
+  "components": [
+    {
+      "active_claims": [
+        {
+          "component_id": "C1",
+          "export_id": "B3",
+          "exported_at": "2026-01-01T10:15:00.000000Z",
+          "owner_claim": "Kim",
+          "replaces": "B2",
+          "revision": "3",
+          "service_id": "S2",
+          "source_id": "B",
+          "state": "active"
+        }
+      ],
+      "audit_trail": [
+        {
+          "export_ids": [
+            "B2",
+            "B1"
+          ],
+          "message": "B2 from source B, revision 2, explicitly replaces B1, revision 1, on C1. Owner claim changes from Pat to Lee. The earlier claim and its service link remain in the record.",
+          "reason_code": "SUPERSEDED_BY_EXPLICIT_REVISION",
+          "requires_review": false,
+          "step": 1
+        },
+        {
+          "export_ids": [
+            "B3",
+            "B2"
+          ],
+          "message": "B3 from source B, revision 3, explicitly replaces B2, revision 2, on C1. Owner claim changes from Lee to Kim. The earlier claim and its service link remain in the record.",
+          "reason_code": "SUPERSEDED_BY_EXPLICIT_REVISION",
+          "requires_review": false,
+          "step": 2
+        },
+        {
+          "export_ids": [
+            "B1",
+            "B2",
+            "B3"
+          ],
+          "message": "All active exports on C1 name Kim. Earlier owner claims were explicitly superseded and remain traceable in history.",
+          "reason_code": "RESOLVED_BY_EXPLICIT_REVISION",
+          "requires_review": false,
+          "step": 3
+        }
+      ],
+      "conflict_status": "resolved",
+      "contributing_export_ids": [
+        "B1",
+        "B2",
+        "B3"
+      ],
+      "distinct_active_owner_claims": [
+        "Kim"
+      ],
+      "distinct_historical_owner_claims": [
+        "Kim",
+        "Lee",
+        "Pat"
+      ],
+      "history": [
+        {
+          "component_id": "C1",
+          "export_id": "B1",
+          "exported_at": "2026-01-01T10:05:00.000000Z",
+          "owner_claim": "Pat",
+          "replaces": "",
+          "revision": "1",
+          "service_id": "S2",
+          "source_id": "B",
+          "state": "superseded",
+          "superseded_by": "B2"
+        },
+        {
+          "component_id": "C1",
+          "export_id": "B2",
+          "exported_at": "2026-01-01T10:10:00.000000Z",
+          "owner_claim": "Lee",
+          "replaces": "B1",
+          "revision": "2",
+          "service_id": "S2",
+          "source_id": "B",
+          "state": "superseded",
+          "superseded_by": "B3"
+        },
+        {
+          "component_id": "C1",
+          "export_id": "B3",
+          "exported_at": "2026-01-01T10:15:00.000000Z",
+          "owner_claim": "Kim",
+          "replaces": "B2",
+          "revision": "3",
+          "service_id": "S2",
+          "source_id": "B",
+          "state": "active"
+        }
+      ],
+      "import_occurrences": {
+        "B1": 2,
+        "B2": 1,
+        "B3": 1
+      },
+      "join_key": "component_id",
+      "join_value": "C1",
+      "links": [
+        {
+          "service_id": "S2",
+          "source_component_id": "C1"
+        }
+      ],
+      "output_component": "C1",
+      "owner_claim": "Kim",
+      "reviews": [],
+      "source_component_ids": [
+        "C1"
+      ],
+      "superseded_claims": [
+        {
+          "component_id": "C1",
+          "export_id": "B1",
+          "exported_at": "2026-01-01T10:05:00.000000Z",
+          "owner_claim": "Pat",
+          "replaces": "",
+          "revision": "1",
+          "service_id": "S2",
+          "source_id": "B",
+          "state": "superseded",
+          "superseded_by": "B2"
+        },
+        {
+          "component_id": "C1",
+          "export_id": "B2",
+          "exported_at": "2026-01-01T10:10:00.000000Z",
+          "owner_claim": "Lee",
+          "replaces": "B1",
+          "revision": "2",
+          "service_id": "S2",
+          "source_id": "B",
+          "state": "superseded",
+          "superseded_by": "B3"
+        }
+      ],
+      "total_import_occurrences": 4
+    }
+  ],
+  "import_log": [
+    {
+      "component_id": "C1",
+      "duplicate": false,
+      "export_id": "B3",
+      "message": "Import 1: recorded B3 for C1.",
+      "position": 1,
+      "reason_code": "IMPORT_RECORDED"
+    },
+    {
+      "component_id": "C1",
+      "duplicate": false,
+      "export_id": "B1",
+      "message": "Import 2: B1 is superseded in the final reconciled set. Its claim remains historical and cannot restore the older owner.",
+      "position": 2,
+      "reason_code": "SUPERSEDED_IMPORT_RETAINED_IN_HISTORY"
+    },
+    {
+      "component_id": "C1",
+      "duplicate": false,
+      "export_id": "B2",
+      "message": "Import 3: B2 is superseded in the final reconciled set. Its claim remains historical and cannot restore the older owner.",
+      "position": 3,
+      "reason_code": "SUPERSEDED_IMPORT_RETAINED_IN_HISTORY"
+    },
+    {
+      "component_id": "C1",
+      "duplicate": true,
+      "export_id": "B1",
+      "message": "Import 4: B1 is superseded in the final reconciled set. Its claim remains historical and cannot restore the older owner.",
+      "position": 4,
+      "reason_code": "SUPERSEDED_IMPORT_RETAINED_IN_HISTORY"
+    }
+  ],
+  "input_file": "inputs/v0.2/revision_chain.csv",
+  "method": "revision_aware",
+  "run": "revision_chain__1__B3_B1_B2_B1",
+  "sequence": "B3+B1+B2+B1"
+}

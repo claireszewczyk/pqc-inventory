@@ -1,0 +1,31 @@
+test_all_18_legacy_outputs_and_six_metrics (test_prototype.LegacyRegression.test_all_18_legacy_outputs_and_six_metrics) ... ok
+test_new_method_on_legacy_inputs_keeps_conflicts_and_separate_ids (test_prototype.LegacyRegression.test_new_method_on_legacy_inputs_keeps_conflicts_and_separate_ids) ... ok
+test_original_v01_files_are_byte_identical (test_prototype.LegacyRegression.test_original_v01_files_are_byte_identical) ... ok
+test_regenerated_v01_outputs_and_scores_are_byte_identical (test_prototype.LegacyRegression.test_regenerated_v01_outputs_and_scores_are_byte_identical) ... ok
+test_regenerated_v02_outputs_and_scores_are_identical (test_prototype.LegacyRegression.test_regenerated_v02_outputs_and_scores_are_identical) ... ok
+test_runners_remain_separate_from_scoring_and_network (test_prototype.LegacyRegression.test_runners_remain_separate_from_scoring_and_network) ... ok
+test_all_v02_fixture_scores_and_audit_explanations (test_prototype.RevisionTests.test_all_v02_fixture_scores_and_audit_explanations) ... ok
+test_competing_revisions_do_not_choose_a_winner (test_prototype.RevisionTests.test_competing_revisions_do_not_choose_a_winner) ... ok
+test_conflicting_reuse_of_export_id_preserves_both_records (test_prototype.RevisionTests.test_conflicting_reuse_of_export_id_preserves_both_records) ... ok
+test_correction_before_predecessor_resolves_when_predecessor_arrives (test_prototype.RevisionTests.test_correction_before_predecessor_resolves_when_predecessor_arrives) ... ok
+test_custom_csv_command_line (test_prototype.RevisionTests.test_custom_csv_command_line) ... ok
+test_distinct_component_ids_with_same_display_name_stay_separate (test_prototype.RevisionTests.test_distinct_component_ids_with_same_display_name_stay_separate) ... ok
+test_duplicate_revision_numbers_are_unresolved (test_prototype.RevisionTests.test_duplicate_revision_numbers_are_unresolved) ... ok
+test_equal_timestamp_replacement_is_unresolved_and_deterministic (test_prototype.RevisionTests.test_equal_timestamp_replacement_is_unresolved_and_deterministic) ... ok
+test_equivalent_timezones_are_equal_instants (test_prototype.RevisionTests.test_equivalent_timezones_are_equal_instants) ... ok
+test_every_arrival_permutation_with_late_replay (test_prototype.RevisionTests.test_every_arrival_permutation_with_late_replay) ... ok
+test_input_is_not_mutated_and_empty_input_is_supported (test_prototype.RevisionTests.test_input_is_not_mutated_and_empty_input_is_supported) ... ok
+test_invalid_replacements_are_visible (test_prototype.RevisionTests.test_invalid_replacements_are_visible) ... ok
+test_links_from_superseded_records_are_preserved (test_prototype.RevisionTests.test_links_from_superseded_records_are_preserved) ... ok
+test_malformed_records_are_rejected (test_prototype.RevisionTests.test_malformed_records_are_rejected) ... ok
+test_newer_export_explicitly_supersedes_older_owner (test_prototype.RevisionTests.test_newer_export_explicitly_supersedes_older_owner) ... ok
+test_newer_timestamp_alone_does_not_supersede (test_prototype.RevisionTests.test_newer_timestamp_alone_does_not_supersede) ... ok
+test_no_revision_evidence_leaves_conflict_visible (test_prototype.RevisionTests.test_no_revision_evidence_leaves_conflict_visible) ... ok
+test_optional_import_tracking (test_prototype.RevisionTests.test_optional_import_tracking) ... ok
+test_revision_chain_and_numeric_revision_order (test_prototype.RevisionTests.test_revision_chain_and_numeric_revision_order) ... ok
+test_scorer_detects_lost_links_and_hidden_conflicts (test_prototype.RevisionTests.test_scorer_detects_lost_links_and_hidden_conflicts) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.166s
+
+OK

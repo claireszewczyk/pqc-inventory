@@ -1,0 +1,54 @@
+{
+  "case": "shared",
+  "components": [
+    {
+      "attributed_claims": [
+        {
+          "component_id": "C1",
+          "export_id": "A",
+          "owner_claim": "Lee"
+        },
+        {
+          "component_id": "C1",
+          "export_id": "B",
+          "owner_claim": "Pat"
+        }
+      ],
+      "conflict_status": "unresolved",
+      "contributing_export_ids": [
+        "A",
+        "B"
+      ],
+      "distinct_owner_claims": [
+        "Lee",
+        "Pat"
+      ],
+      "join_key": "component_id",
+      "join_value": "C1",
+      "links": [
+        {
+          "service_id": "S1",
+          "source_component_id": "C1"
+        },
+        {
+          "service_id": "S2",
+          "source_component_id": "C1"
+        }
+      ],
+      "output_component": "C1",
+      "reviews": [
+        {
+          "component_id": "C1",
+          "reason": "more than one distinct owner claim",
+          "status": "unresolved"
+        }
+      ],
+      "source_component_ids": [
+        "C1"
+      ]
+    }
+  ],
+  "input_file": "inputs/shared.csv",
+  "method": "conflict_preserving",
+  "sequence": "A+B+A"
+}
