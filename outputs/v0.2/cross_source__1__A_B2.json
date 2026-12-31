@@ -1,0 +1,144 @@
+{
+  "case": "cross_source",
+  "components": [
+    {
+      "active_claims": [
+        {
+          "component_id": "C1",
+          "export_id": "A",
+          "exported_at": "2026-01-01T10:00:00.000000Z",
+          "owner_claim": "Lee",
+          "replaces": "",
+          "revision": "1",
+          "service_id": "S1",
+          "source_id": "A",
+          "state": "active"
+        },
+        {
+          "component_id": "C1",
+          "export_id": "B2",
+          "exported_at": "2026-01-01T10:10:00.000000Z",
+          "owner_claim": "Lee",
+          "replaces": "A",
+          "revision": "2",
+          "service_id": "S2",
+          "source_id": "B",
+          "state": "active"
+        }
+      ],
+      "audit_trail": [
+        {
+          "export_ids": [
+            "B2",
+            "A"
+          ],
+          "message": "B2 cannot replace A: both records need the same source, a revision number, and an export timestamp.",
+          "reason_code": "INVALID_SUPERSESSION",
+          "requires_review": true,
+          "step": 1
+        },
+        {
+          "export_ids": [
+            "A",
+            "B2"
+          ],
+          "message": "Ownership of C1 remains unresolved. One review lists all reasons.",
+          "reason_code": "REVIEW_REQUIRED",
+          "requires_review": true,
+          "step": 2
+        }
+      ],
+      "conflict_status": "unresolved",
+      "contributing_export_ids": [
+        "A",
+        "B2"
+      ],
+      "distinct_active_owner_claims": [
+        "Lee"
+      ],
+      "distinct_historical_owner_claims": [
+        "Lee"
+      ],
+      "history": [
+        {
+          "component_id": "C1",
+          "export_id": "A",
+          "exported_at": "2026-01-01T10:00:00.000000Z",
+          "owner_claim": "Lee",
+          "replaces": "",
+          "revision": "1",
+          "service_id": "S1",
+          "source_id": "A",
+          "state": "active"
+        },
+        {
+          "component_id": "C1",
+          "export_id": "B2",
+          "exported_at": "2026-01-01T10:10:00.000000Z",
+          "owner_claim": "Lee",
+          "replaces": "A",
+          "revision": "2",
+          "service_id": "S2",
+          "source_id": "B",
+          "state": "active"
+        }
+      ],
+      "import_occurrences": {
+        "A": 1,
+        "B2": 1
+      },
+      "join_key": "component_id",
+      "join_value": "C1",
+      "links": [
+        {
+          "service_id": "S1",
+          "source_component_id": "C1"
+        },
+        {
+          "service_id": "S2",
+          "source_component_id": "C1"
+        }
+      ],
+      "output_component": "C1",
+      "owner_claim": null,
+      "reviews": [
+        {
+          "component_id": "C1",
+          "reason": "B2 cannot replace A: both records need the same source, a revision number, and an export timestamp.",
+          "reason_codes": [
+            "INVALID_SUPERSESSION",
+            "REVIEW_REQUIRED"
+          ],
+          "status": "unresolved"
+        }
+      ],
+      "source_component_ids": [
+        "C1"
+      ],
+      "superseded_claims": [],
+      "total_import_occurrences": 2
+    }
+  ],
+  "import_log": [
+    {
+      "component_id": "C1",
+      "duplicate": false,
+      "export_id": "A",
+      "message": "Import 1: recorded A for C1.",
+      "position": 1,
+      "reason_code": "IMPORT_RECORDED"
+    },
+    {
+      "component_id": "C1",
+      "duplicate": false,
+      "export_id": "B2",
+      "message": "Import 2: recorded B2 for C1.",
+      "position": 2,
+      "reason_code": "IMPORT_RECORDED"
+    }
+  ],
+  "input_file": "inputs/v0.2/cross_source.csv",
+  "method": "revision_aware",
+  "run": "cross_source__1__A_B2",
+  "sequence": "A+B2"
+}

@@ -1,0 +1,51 @@
+{
+  "shared": {
+    "components": [
+      "C1"
+    ],
+    "links": [
+      [
+        "S1",
+        "C1"
+      ],
+      [
+        "S2",
+        "C1"
+      ]
+    ],
+    "owner_claims": {
+      "C1": [
+        "Lee",
+        "Pat"
+      ]
+    },
+    "review_components": [
+      "C1"
+    ]
+  },
+  "control": {
+    "components": [
+      "C1",
+      "C2"
+    ],
+    "links": [
+      [
+        "S1",
+        "C1"
+      ],
+      [
+        "S2",
+        "C2"
+      ]
+    ],
+    "owner_claims": {
+      "C1": [
+        "Lee"
+      ],
+      "C2": [
+        "Pat"
+      ]
+    },
+    "review_components": []
+  }
+}

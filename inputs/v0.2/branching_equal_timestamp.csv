@@ -1,0 +1,5 @@
+export_id,source_id,revision,exported_at,replaces,service_id,component_id,display_name,owner_claim
+A,A,1,2026-01-01T10:00:00Z,,S1,C1,Quartz,Lee
+B1,B,1,2026-01-01T10:05:00Z,,S2,C1,Quartz,Pat
+B2,B,2,2026-01-01T10:10:00Z,B1,S2,C1,Quartz,Lee
+Alt1,B,3,2026-01-01T10:10:00Z,B1,S2,C1,Quartz,Kim

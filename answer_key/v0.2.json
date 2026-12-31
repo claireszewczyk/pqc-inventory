@@ -1,0 +1,484 @@
+{
+  "branching_equal_timestamp": {
+    "components": {
+      "C1": {
+        "active_owners": [
+          "Kim",
+          "Lee",
+          "Pat"
+        ],
+        "conflict_status": "unresolved",
+        "owner_claim": null,
+        "required_reason": "BRANCHING_SUPERSESSION",
+        "review": true
+      }
+    },
+    "history": {
+      "C1": [
+        [
+          "A",
+          "Lee"
+        ],
+        [
+          "Alt1",
+          "Kim"
+        ],
+        [
+          "B1",
+          "Pat"
+        ],
+        [
+          "B2",
+          "Lee"
+        ]
+      ]
+    },
+    "links": [
+      [
+        "S1",
+        "C1"
+      ],
+      [
+        "S2",
+        "C1"
+      ]
+    ]
+  },
+  "correction": {
+    "components": {
+      "C1": {
+        "active_owners": [
+          "Lee"
+        ],
+        "conflict_status": "resolved",
+        "owner_claim": "Lee",
+        "required_reason": "RESOLVED_BY_EXPLICIT_REVISION",
+        "review": false
+      }
+    },
+    "history": {
+      "C1": [
+        [
+          "A",
+          "Lee"
+        ],
+        [
+          "B1",
+          "Pat"
+        ],
+        [
+          "B2",
+          "Lee"
+        ]
+      ]
+    },
+    "links": [
+      [
+        "S1",
+        "C1"
+      ],
+      [
+        "S2",
+        "C1"
+      ]
+    ]
+  },
+  "cross_component": {
+    "components": {
+      "C1": {
+        "active_owners": [
+          "Lee"
+        ],
+        "conflict_status": "unresolved",
+        "owner_claim": null,
+        "required_reason": "CROSS_COMPONENT_SUPERSESSION",
+        "review": true
+      },
+      "C2": {
+        "active_owners": [
+          "Pat"
+        ],
+        "conflict_status": "none",
+        "owner_claim": "Pat",
+        "required_reason": "NO_ACTIVE_CONFLICT",
+        "review": false
+      }
+    },
+    "history": {
+      "C1": [
+        [
+          "A",
+          "Lee"
+        ],
+        [
+          "B2",
+          "Lee"
+        ]
+      ],
+      "C2": [
+        [
+          "B1",
+          "Pat"
+        ]
+      ]
+    },
+    "links": [
+      [
+        "S1",
+        "C1"
+      ],
+      [
+        "S2",
+        "C1"
+      ],
+      [
+        "S2",
+        "C2"
+      ]
+    ]
+  },
+  "cross_source": {
+    "components": {
+      "C1": {
+        "active_owners": [
+          "Lee"
+        ],
+        "conflict_status": "unresolved",
+        "owner_claim": null,
+        "required_reason": "INVALID_SUPERSESSION",
+        "review": true
+      }
+    },
+    "history": {
+      "C1": [
+        [
+          "A",
+          "Lee"
+        ],
+        [
+          "B2",
+          "Lee"
+        ]
+      ]
+    },
+    "links": [
+      [
+        "S1",
+        "C1"
+      ],
+      [
+        "S2",
+        "C1"
+      ]
+    ]
+  },
+  "different_components": {
+    "components": {
+      "C1": {
+        "active_owners": [
+          "Lee"
+        ],
+        "conflict_status": "none",
+        "owner_claim": "Lee",
+        "required_reason": "NO_ACTIVE_CONFLICT",
+        "review": false
+      },
+      "C2": {
+        "active_owners": [
+          "Pat"
+        ],
+        "conflict_status": "none",
+        "owner_claim": "Pat",
+        "required_reason": "NO_ACTIVE_CONFLICT",
+        "review": false
+      }
+    },
+    "history": {
+      "C1": [
+        [
+          "A",
+          "Lee"
+        ]
+      ],
+      "C2": [
+        [
+          "B1",
+          "Pat"
+        ]
+      ]
+    },
+    "links": [
+      [
+        "S1",
+        "C1"
+      ],
+      [
+        "S2",
+        "C2"
+      ]
+    ]
+  },
+  "duplicate_revision": {
+    "components": {
+      "C1": {
+        "active_owners": [
+          "Kim",
+          "Lee",
+          "Pat"
+        ],
+        "conflict_status": "unresolved",
+        "owner_claim": null,
+        "required_reason": "REVISION_NUMBER_CONFLICT",
+        "review": true
+      }
+    },
+    "history": {
+      "C1": [
+        [
+          "A",
+          "Lee"
+        ],
+        [
+          "Alt1",
+          "Kim"
+        ],
+        [
+          "B1",
+          "Pat"
+        ]
+      ]
+    },
+    "links": [
+      [
+        "S1",
+        "C1"
+      ],
+      [
+        "S2",
+        "C1"
+      ]
+    ]
+  },
+  "equal_timestamp_independent": {
+    "components": {
+      "C1": {
+        "active_owners": [
+          "Lee",
+          "Pat"
+        ],
+        "conflict_status": "unresolved",
+        "owner_claim": null,
+        "required_reason": "EQUAL_TIMESTAMP_CONFLICT",
+        "review": true
+      }
+    },
+    "history": {
+      "C1": [
+        [
+          "A",
+          "Lee"
+        ],
+        [
+          "B1",
+          "Pat"
+        ]
+      ]
+    },
+    "links": [
+      [
+        "S1",
+        "C1"
+      ],
+      [
+        "S2",
+        "C1"
+      ]
+    ]
+  },
+  "equal_timestamp_replacement": {
+    "components": {
+      "C1": {
+        "active_owners": [
+          "Lee",
+          "Pat"
+        ],
+        "conflict_status": "unresolved",
+        "owner_claim": null,
+        "required_reason": "EQUAL_TIMESTAMP_CONFLICT",
+        "review": true
+      }
+    },
+    "history": {
+      "C1": [
+        [
+          "A",
+          "Lee"
+        ],
+        [
+          "B1",
+          "Pat"
+        ],
+        [
+          "B2",
+          "Lee"
+        ]
+      ]
+    },
+    "links": [
+      [
+        "S1",
+        "C1"
+      ],
+      [
+        "S2",
+        "C1"
+      ]
+    ]
+  },
+  "missing_predecessor": {
+    "components": {
+      "C1": {
+        "active_owners": [
+          "Lee"
+        ],
+        "conflict_status": "unresolved",
+        "owner_claim": null,
+        "required_reason": "MISSING_PREDECESSOR",
+        "review": true
+      }
+    },
+    "history": {
+      "C1": [
+        [
+          "A",
+          "Lee"
+        ],
+        [
+          "B2",
+          "Lee"
+        ]
+      ]
+    },
+    "links": [
+      [
+        "S1",
+        "C1"
+      ],
+      [
+        "S2",
+        "C1"
+      ]
+    ]
+  },
+  "newer_without_replacement": {
+    "components": {
+      "C1": {
+        "active_owners": [
+          "Lee",
+          "Pat"
+        ],
+        "conflict_status": "unresolved",
+        "owner_claim": null,
+        "required_reason": "CONFLICT_WITHOUT_EFFECTIVE_SUPERSESSION",
+        "review": true
+      }
+    },
+    "history": {
+      "C1": [
+        [
+          "A",
+          "Lee"
+        ],
+        [
+          "B1",
+          "Pat"
+        ],
+        [
+          "B2",
+          "Lee"
+        ]
+      ]
+    },
+    "links": [
+      [
+        "S1",
+        "C1"
+      ],
+      [
+        "S2",
+        "C1"
+      ]
+    ]
+  },
+  "no_revision_evidence": {
+    "components": {
+      "C1": {
+        "active_owners": [
+          "Lee",
+          "Pat"
+        ],
+        "conflict_status": "unresolved",
+        "owner_claim": null,
+        "required_reason": "CONFLICT_WITHOUT_EFFECTIVE_SUPERSESSION",
+        "review": true
+      }
+    },
+    "history": {
+      "C1": [
+        [
+          "A",
+          "Lee"
+        ],
+        [
+          "B1",
+          "Pat"
+        ]
+      ]
+    },
+    "links": [
+      [
+        "S1",
+        "C1"
+      ],
+      [
+        "S2",
+        "C1"
+      ]
+    ]
+  },
+  "revision_chain": {
+    "components": {
+      "C1": {
+        "active_owners": [
+          "Kim"
+        ],
+        "conflict_status": "resolved",
+        "owner_claim": "Kim",
+        "required_reason": "RESOLVED_BY_EXPLICIT_REVISION",
+        "review": false
+      }
+    },
+    "history": {
+      "C1": [
+        [
+          "B1",
+          "Pat"
+        ],
+        [
+          "B2",
+          "Lee"
+        ],
+        [
+          "B3",
+          "Kim"
+        ]
+      ]
+    },
+    "links": [
+      [
+        "S2",
+        "C1"
+      ]
+    ]
+  }
+}

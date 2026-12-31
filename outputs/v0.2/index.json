@@ -1,0 +1,22 @@
+[
+  "outputs/v0.2/correction__1__A_B1_B2.json",
+  "outputs/v0.2/correction__2__A_B1_B2_B1.json",
+  "outputs/v0.2/correction__3__B2_A_B1.json",
+  "outputs/v0.2/correction__4__B2_B1_A_B1.json",
+  "outputs/v0.2/no_revision_evidence__1__A_B1.json",
+  "outputs/v0.2/no_revision_evidence__2__B1_A.json",
+  "outputs/v0.2/newer_without_replacement__1__B1_B2_A.json",
+  "outputs/v0.2/equal_timestamp_replacement__1__A_B1_B2.json",
+  "outputs/v0.2/equal_timestamp_replacement__2__B2_B1_A.json",
+  "outputs/v0.2/equal_timestamp_independent__1__A_B1.json",
+  "outputs/v0.2/equal_timestamp_independent__2__B1_A.json",
+  "outputs/v0.2/branching_equal_timestamp__1__A_B1_B2_Alt1.json",
+  "outputs/v0.2/branching_equal_timestamp__2__Alt1_B2_B1_A.json",
+  "outputs/v0.2/revision_chain__1__B3_B1_B2_B1.json",
+  "outputs/v0.2/missing_predecessor__1__B2_A.json",
+  "outputs/v0.2/different_components__1__A_B1.json",
+  "outputs/v0.2/cross_component__1__A_B1_B2.json",
+  "outputs/v0.2/cross_source__1__A_B2.json",
+  "outputs/v0.2/duplicate_revision__1__A_B1_Alt1.json",
+  "outputs/v0.2/duplicate_revision__2__Alt1_B1_A.json"
+]

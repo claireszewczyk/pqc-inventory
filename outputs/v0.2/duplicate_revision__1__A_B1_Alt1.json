@@ -1,0 +1,218 @@
+{
+  "case": "duplicate_revision",
+  "components": [
+    {
+      "active_claims": [
+        {
+          "component_id": "C1",
+          "export_id": "A",
+          "exported_at": "2026-01-01T10:00:00.000000Z",
+          "owner_claim": "Lee",
+          "replaces": "",
+          "revision": "1",
+          "service_id": "S1",
+          "source_id": "A",
+          "state": "active"
+        },
+        {
+          "component_id": "C1",
+          "export_id": "Alt1",
+          "exported_at": "2026-01-01T10:05:00.000000Z",
+          "owner_claim": "Kim",
+          "replaces": "",
+          "revision": "1",
+          "service_id": "S2",
+          "source_id": "B",
+          "state": "active"
+        },
+        {
+          "component_id": "C1",
+          "export_id": "B1",
+          "exported_at": "2026-01-01T10:05:00.000000Z",
+          "owner_claim": "Pat",
+          "replaces": "",
+          "revision": "1",
+          "service_id": "S2",
+          "source_id": "B",
+          "state": "active"
+        }
+      ],
+      "audit_trail": [
+        {
+          "deterministic_order": [
+            "Alt1",
+            "B1"
+          ],
+          "equal_timestamp": true,
+          "export_ids": [
+            "Alt1",
+            "B1"
+          ],
+          "message": "Source B has multiple different records for revision 1 on C1. No revision is chosen automatically. At least two share the same timestamp.",
+          "reason_code": "REVISION_NUMBER_CONFLICT",
+          "requires_review": true,
+          "step": 1
+        },
+        {
+          "deterministic_order": [
+            "A",
+            "Alt1",
+            "B1"
+          ],
+          "export_ids": [
+            "A",
+            "Alt1",
+            "B1"
+          ],
+          "message": "Active exports on C1 disagree about the owner: Kim, Lee, Pat. No effective supersession settles this disagreement.",
+          "reason_code": "CONFLICT_WITHOUT_EFFECTIVE_SUPERSESSION",
+          "requires_review": true,
+          "step": 2
+        },
+        {
+          "deterministic_order": [
+            "Alt1",
+            "B1"
+          ],
+          "export_ids": [
+            "Alt1",
+            "B1"
+          ],
+          "message": "Active exports on C1 with the same timestamp name different owners. Display order is Alt1, B1; no claim is given authority by sorting.",
+          "reason_code": "EQUAL_TIMESTAMP_CONFLICT",
+          "requires_review": true,
+          "step": 3
+        },
+        {
+          "export_ids": [
+            "A",
+            "Alt1",
+            "B1"
+          ],
+          "message": "Ownership of C1 remains unresolved. One review lists all reasons.",
+          "reason_code": "REVIEW_REQUIRED",
+          "requires_review": true,
+          "step": 4
+        }
+      ],
+      "conflict_status": "unresolved",
+      "contributing_export_ids": [
+        "A",
+        "Alt1",
+        "B1"
+      ],
+      "distinct_active_owner_claims": [
+        "Kim",
+        "Lee",
+        "Pat"
+      ],
+      "distinct_historical_owner_claims": [
+        "Kim",
+        "Lee",
+        "Pat"
+      ],
+      "history": [
+        {
+          "component_id": "C1",
+          "export_id": "A",
+          "exported_at": "2026-01-01T10:00:00.000000Z",
+          "owner_claim": "Lee",
+          "replaces": "",
+          "revision": "1",
+          "service_id": "S1",
+          "source_id": "A",
+          "state": "active"
+        },
+        {
+          "component_id": "C1",
+          "export_id": "Alt1",
+          "exported_at": "2026-01-01T10:05:00.000000Z",
+          "owner_claim": "Kim",
+          "replaces": "",
+          "revision": "1",
+          "service_id": "S2",
+          "source_id": "B",
+          "state": "active"
+        },
+        {
+          "component_id": "C1",
+          "export_id": "B1",
+          "exported_at": "2026-01-01T10:05:00.000000Z",
+          "owner_claim": "Pat",
+          "replaces": "",
+          "revision": "1",
+          "service_id": "S2",
+          "source_id": "B",
+          "state": "active"
+        }
+      ],
+      "import_occurrences": {
+        "A": 1,
+        "Alt1": 1,
+        "B1": 1
+      },
+      "join_key": "component_id",
+      "join_value": "C1",
+      "links": [
+        {
+          "service_id": "S1",
+          "source_component_id": "C1"
+        },
+        {
+          "service_id": "S2",
+          "source_component_id": "C1"
+        }
+      ],
+      "output_component": "C1",
+      "owner_claim": null,
+      "reviews": [
+        {
+          "component_id": "C1",
+          "reason": "Source B has multiple different records for revision 1 on C1. No revision is chosen automatically. At least two share the same timestamp.; Active exports on C1 disagree about the owner: Kim, Lee, Pat. No effective supersession settles this disagreement.; Active exports on C1 with the same timestamp name different owners. Display order is Alt1, B1; no claim is given authority by sorting.",
+          "reason_codes": [
+            "REVISION_NUMBER_CONFLICT",
+            "EQUAL_TIMESTAMP_CONFLICT",
+            "CONFLICT_WITHOUT_EFFECTIVE_SUPERSESSION",
+            "REVIEW_REQUIRED"
+          ],
+          "status": "unresolved"
+        }
+      ],
+      "source_component_ids": [
+        "C1"
+      ],
+      "superseded_claims": [],
+      "total_import_occurrences": 3
+    }
+  ],
+  "import_log": [
+    {
+      "component_id": "C1",
+      "duplicate": false,
+      "export_id": "A",
+      "message": "Import 1: recorded A for C1.",
+      "position": 1,
+      "reason_code": "IMPORT_RECORDED"
+    },
+    {
+      "component_id": "C1",
+      "duplicate": false,
+      "export_id": "B1",
+      "message": "Import 2: recorded B1 for C1.",
+      "position": 2,
+      "reason_code": "IMPORT_RECORDED"
+    },
+    {
+      "component_id": "C1",
+      "duplicate": false,
+      "export_id": "Alt1",
+      "message": "Import 3: recorded Alt1 for C1.",
+      "position": 3,
+      "reason_code": "IMPORT_RECORDED"
+    }
+  ],
+  "input_file": "inputs/v0.2/duplicate_revision.csv",
+  "method": "revision_aware",
+  "run": "duplicate_revision__1__A_B1_Alt1",
+  "sequence": "A+B1+Alt1"
+}

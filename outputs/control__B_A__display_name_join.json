@@ -1,0 +1,35 @@
+{
+  "case": "control",
+  "components": [
+    {
+      "conflict_status": "not_reviewed",
+      "contributing_export_ids": [
+        "A",
+        "B"
+      ],
+      "discarded_history": "unavailable",
+      "join_key": "display_name",
+      "join_value": "Quartz",
+      "links": [
+        {
+          "service_id": "S1",
+          "source_component_id": "C1"
+        },
+        {
+          "service_id": "S2",
+          "source_component_id": "C2"
+        }
+      ],
+      "output_component": "display:Quartz",
+      "retained_owner_claim": "Lee",
+      "reviews": [],
+      "source_component_ids": [
+        "C1",
+        "C2"
+      ]
+    }
+  ],
+  "input_file": "inputs/control.csv",
+  "method": "display_name_join",
+  "sequence": "B+A"
+}
