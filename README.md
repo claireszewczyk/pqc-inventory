@@ -109,6 +109,8 @@ Scoring measures `lost_links`, `false_merges`, `hidden_conflicts`, `duplicate_re
 
 The tool has been evaluated only on small fictional tables. It assumes that each exporter identifies its own revisions honestly and consistently. It does not verify inventory data, assess cryptographic algorithms, or decide which system should be migrated first. Reconciling competing branches of corrections remains a topic for a future version.
 
+If this saves you an afternoon, leaving a star helps other people find the repo.
+
 ## License
 
 Licensed under the [Apache License, Version 2.0](LICENSE).
